@@ -1,4 +1,4 @@
-# ⌨️ Typing App
+# ⌨️ Dynamic Typing Animation App
 
 An interactive and visually engaging Typing Animation Web Application built using modern frontend technologies.  
 This project demonstrates dynamic typing effects and smooth UI interactions.
@@ -8,6 +8,7 @@ This project demonstrates dynamic typing effects and smooth UI interactions.
 ## 🚀 Live Demo
 
 🔗 https://typing-app-seven.vercel.app/
+    
 
 ---
 
@@ -84,7 +85,10 @@ To deploy your own version:
 
 ## 📸 Screenshots
 
-(Add project screenshots here for better presentation)
+<img width="1920" height="1080" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/96f0dda5-a0f0-4ea6-9a7c-e8d7f46c466c" />
+
+<img width="1920" height="1080" alt="Screenshot (118)" src="https://github.com/user-attachments/assets/705d23a2-523e-4811-a476-7f88b8811ff4" />
+
 
 ---
 
