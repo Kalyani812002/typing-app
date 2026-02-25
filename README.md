@@ -1,21 +1,101 @@
-# Typing App
+# ⌨️ Typing App
 
-## Description
-This is a typing animation application built using JavaScript.
+An interactive and visually engaging Typing Animation Web Application built using modern frontend technologies.  
+This project demonstrates dynamic typing effects and smooth UI interactions.
 
-## Tech Stack
-HTML
-CSS
-JavaScript
+---
 
-## Features
-- Typing animation
-- Dynamic text effect
-- Simple UI
+## 🚀 Live Demo
 
-## How to Run
-1. Download or clone the repository
-2. Open index.html in browser
+🔗 https://typing-app-seven.vercel.app/
 
-## Live Demo
-(Add your deployed link here)
+---
+
+## 📌 About the Project
+
+The Typing App showcases animated typing effects that simulate real-time text typing on the screen.  
+It enhances user experience and demonstrates DOM manipulation using JavaScript.
+
+This project is ideal for learning:
+- JavaScript logic building
+- DOM manipulation
+- UI animations
+- Basic project deployment
+
+---
+
+## 🛠 Tech Stack
+
+- HTML5  
+- CSS3  
+- JavaScript  
+
+---
+
+## ✨ Features
+
+- ⌨️ Real-time typing animation  
+- 🎨 Clean and responsive UI  
+- ⚡ Smooth transitions  
+- 📱 Mobile-friendly layout  
+
+---
+
+## 📂 Project Structure
+
+```
+typing-app/
+│
+├── index.html
+├── style.css
+├── script.js
+├── package.json
+└── README.md
+```
+
+---
+
+## 💻 How to Run Locally
+
+1️⃣ Clone the repository  
+```bash
+git clone https://github.com/Kalyani812002/typing-app.git
+```
+
+2️⃣ Navigate to the project folder  
+```bash
+cd typing-app
+```
+
+3️⃣ Open `index.html` in your browser  
+
+---
+
+## 🌍 Deployment
+
+This project is deployed using **Vercel**.
+
+To deploy your own version:
+- Push your project to GitHub
+- Connect GitHub to Vercel
+- Click Deploy
+
+---
+
+## 📸 Screenshots
+
+(Add project screenshots here for better presentation)
+
+---
+
+## 👩‍💻 Author
+
+**Kalyani Kadam**  
+Aspiring Full Stack Developer  
+Passionate about Java, Spring Boot & Frontend Development  
+
+---
+
+## 📜 License
+
+This project is created for learning and portfolio purposes.
