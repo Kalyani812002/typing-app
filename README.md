@@ -95,8 +95,7 @@ To deploy your own version:
 ## 👩‍💻 Author
 
 **Kalyani Kadam**  
-Aspiring Full Stack Developer  
-Passionate about Java, Spring Boot & Frontend Development  
+Frontend Developer | React | Angular | JavaScript 
 
 ---
 
